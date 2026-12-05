@@ -15,7 +15,7 @@ for i in range(0, times):
   number_1 = randrange(10)
   number_2 = randrange(10)
   operator = choice(operators)
-  1# Se imprime la cuenta.
+  # Se imprime la cuenta.
   print(f"{i+1}- ¿Cuánto es {number_1} {operator} {number_2}?")
   # Le pedimos al usuario el resultado
   result = int(input("resultado: "))
@@ -53,9 +53,10 @@ for i in range(0, times):
 end_time = datetime.now()
 # Restando las fechas obtenemos el tiempo transcurrido.
 total_time = end_time - init_time
+print("="*25)
 # Mostramos ese tiempo en segundos.
-print(f"\n Tardaste {total_time.seconds} segundos.")
+print(f"Tardaste {total_time.seconds} segundos.")
 # Mostramos la cantidad de respuestas correctas.
-print(f" {correctas} respuestas correctas.")
+print(f"{correctas} respuestas correctas.")
 # Mostramos la cantidad de respuestas incorrectas.
-print(f" {incorrectas} respuestas incorrectas.")
+print(f"{incorrectas} respuestas incorrectas.")
